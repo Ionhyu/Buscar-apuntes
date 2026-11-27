@@ -1,0 +1,1 @@
+Un heap permite sacar el mayor elemento rapido sirve para el top K.

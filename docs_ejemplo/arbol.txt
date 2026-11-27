@@ -1,0 +1,1 @@
+El arbol binaio de busqueda ordena claves. La tabla hash no las ordena. 
